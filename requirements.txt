@@ -1,0 +1,13 @@
+streamlit
+pandas
+yfinance
+
+numpy
+scikit-learn
+vaderSentiment
+lxml
+requests
+fredapi
+transformers
+torch
+shap
